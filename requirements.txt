@@ -1,0 +1,17 @@
+# Azure AI Content Safety - text/image moderation, blocklists
+azure-ai-contentsafety>=1.0.0,<2.0.0
+
+# Azure AI Language - PII detection (TextAnalysisContentSafetyPII.py)
+azure-ai-textanalytics>=5.4.0,<6.0.0
+
+# Azure AI Vision - OCR / face detection (ImageAnalysis.py)
+azure-ai-vision-imageanalysis>=1.0.0,<2.0.0
+
+# Shared credential types (AzureKeyCredential) and exceptions
+azure-core>=1.30.0,<2.0.0
+
+# Load .env configuration
+python-dotenv>=1.0.0,<2.0.0
+
+# Download sample images by URL (ImageAnalysis.py)
+requests>=2.31.0,<3.0.0
